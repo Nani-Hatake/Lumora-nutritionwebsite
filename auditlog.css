@@ -1,0 +1,104 @@
+
+body{
+    margin:0;
+    font-family:Segoe UI, sans-serif;
+ background: linear-gradient(135deg, #eaf5e4, #f5faf0, #ffffff);
+    color:black;
+}
+.container{
+    width:95%;
+    margin:40px auto;
+}
+h2{
+    text-align:center;
+    margin-bottom:30px;
+    letter-spacing:2px;
+}
+.table-box{
+ background-color: white;
+    backdrop-filter:blur(12px);
+    padding:20px;
+    box-shadow:0 8px 30px rgba(0,0,0,0.4);
+    overflow-y:auto;
+    height:650px;
+}
+table{
+    
+    width:100%;
+    border-collapse:collapse;
+}
+th,td{
+    padding:14px;
+    text-align:center;
+}
+th{
+    background:#ffffff20;
+    font-weight:600;
+}
+
+tr:hover{
+    background:#ffffff15;
+    transition:0.3s;
+}
+#thead{
+background:lightblue;
+}
+.badge{
+    padding:5px 10px;
+    border-radius:20px;
+    font-size:12px;
+    font-weight:bold;
+    width:100px;
+}
+.CREATE{
+    background:#28a745;
+}
+.UPDATE{
+    background:#ffc107;color:#000;
+}
+.DELETE{
+    background:#dc3545;
+    color:white;
+}
+.role-admin{
+    background:#007bff;
+    color:white;
+}
+.role-manager{
+    background:#6f42c1;
+    color:white;
+}
+.nav{
+    text-align:center;
+    margin-bottom:20px;
+}
+.nav a{
+    color:#fff;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:600;
+}
+.nav a:hover{
+    text-decoration:underline;
+}
+#auditlog-logo{
+    text-align:center;
+    margin-top:-22px;
+    margin-bottom:0.8em;
+}
+#trow{
+    position: sticky;
+    background: lightblue;
+}
+.thead{
+    position: fixed;
+}
+tbody{
+    margin-bottom:1em;
+}
+tbody tr{
+   
+    background-color:white;
+   
+}
+

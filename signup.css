@@ -1,0 +1,14 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+#signup{
+    margin-bottom: unset;
+}
+.signupname{
+    margin-top:unset;
+}
+p{
+    margin-top: 1rem;
+}

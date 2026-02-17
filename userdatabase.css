@@ -1,0 +1,156 @@
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif
+}
+
+body{
+background:#e8f5e9
+}
+
+.crud-container{
+width:80%;
+height:650px;
+margin:4rem auto;
+background:#fff;
+padding:2rem;
+border-radius:16px;
+box-shadow:0 10px 30px rgba(0,0,0,.08)
+}
+
+.crud-title{
+text-align:center;
+color:#2f5d34;
+margin-bottom:2rem;
+font-size:2rem
+}
+
+.crud-form{
+display:grid;
+grid-template-columns:repeat(5,1fr);
+gap:1rem;
+margin-bottom:2rem
+}
+
+.crud-form input{
+padding:.8rem;
+border:1px solid #cfd8dc;
+border-radius:8px
+}
+
+.crud-form button{
+background:#3a7d44;
+color:#fff;
+border:none;
+border-radius:8px;
+cursor:pointer;
+font-weight:600
+}
+.btn-save{
+    padding:10px;
+}
+
+.crud-table table{
+width:100%;
+border-collapse:collapse;
+
+}
+#action-crud{
+    gap:102px;
+}
+.crud-table th{
+background:#e0f2e9;
+color:#2f5d34;
+padding:12px
+}
+
+.crud-table td{
+padding:10px;
+border-bottom:1px solid #e0e0e0;
+text-align:center
+
+}
+
+.edit{
+background:#66bb6a;
+color:#fff;
+border:none;
+padding:6px 10px;
+border-radius:6px;
+cursor:pointer;
+margin-right:10px;
+}
+
+.delete{
+background:#ef5350;
+color:#fff;
+border:none;
+padding:6px 10px;
+border-radius:6px;
+cursor:pointer;
+margin-left:1em;
+}
+
+@media(max-width:900px){
+.crud-container{width:95%}
+.crud-form{grid-template-columns:1fr 1fr}
+}
+
+@media(max-width:500px){
+.crud-form{grid-template-columns:1fr}
+}
+
+
+
+
+
+
+
+
+
+.m_name .m_number .m_address .m_city{
+width:50%;
+}
+
+
+.edit{background:#1976d2}
+.delete{background:#d32f2f}
+
+.modal{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.6);
+    display:none;
+    align-items:center;
+    justify-content:center
+}
+
+.modal-box{
+    background:#fff;
+    padding:20px;
+    border-radius:10px;
+    width:90%;
+    max-width:400px
+}
+
+.modal-box input {
+    width: 91%;
+    margin-bottom: 10px;
+}
+
+.modal-actions{
+    display:flex;
+    gap:10px;
+    justify-content:flex-end
+}
+
+@media(max-width:768px){
+    .crud-container{width:95%}
+    .crud-form{grid-template-columns:1fr}
+.modal-box input {
+    width: 90%;
+    margin-bottom: 10px;
+}
+}
